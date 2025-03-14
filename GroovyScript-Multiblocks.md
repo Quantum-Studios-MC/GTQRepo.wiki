@@ -65,7 +65,7 @@ public class MetaTileEntityGreenhouse extends RecipeMapMultiblockController {
     public ICubeRenderer getBaseTexture(IMultiblockPart sourcePart) {
         return Textures.VOLTAGE_CASINGS[0]
     }
-}```
+}`
 
 First we begin with the actual MetaTileEntity. We make the class using “public class” as you can see;
 Next, we make its recipe-map.
