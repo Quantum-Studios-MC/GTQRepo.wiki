@@ -116,4 +116,6 @@ modid.machine.(name).name=(Name)
 
 Our modid is gtaurora. This will add a lang entry which allows you to write the in-game name of the block.
 
-If you’ve done everything correctly, it should boot without issues. I highly suggest you use a test instance with only groovy, JEI, and GregTech to test it quickl
+If you’ve done everything correctly, it should boot without issues. I highly suggest you use a test instance with only groovy, JEI, and GregTech to test it quickly.
+
+And that’s all for now. If anyone needs to add something to this please pr or dm me on discord (iristhepianist)
