@@ -4,8 +4,7 @@ First we begin with our actual multiblock code. This is located in [classes](htt
 
 Here is one example.
 
-``
-package classes
+``package classes
 
 import gregtech.api.metatileentity.MetaTileEntity
 import gregtech.api.metatileentity.interfaces.IGregTechTileEntity
