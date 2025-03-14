@@ -1,10 +1,10 @@
-``````````````The CRMC wiki is slightly outtdated for this one. So, i will be explaining it here.
+The CRMC wiki is slightly outtdated for this one. So, i will be explaining it here.
 
 First we begin with our actual multiblock code. This is located in [classes](https://github.com/iristhepianist/GTQRepo/tree/main/classes). The file must be named MetaTileEntity(Name).
 
 Here is one example.
 
-```groovy
+``groovy
 package classes
 
 import gregtech.api.metatileentity.MetaTileEntity
