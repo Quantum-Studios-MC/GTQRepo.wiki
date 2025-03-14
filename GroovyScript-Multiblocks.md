@@ -101,7 +101,7 @@ There is actually no reason to do this weird MetaBlocks stuff. You can also do b
 ```
 Simple as that.
 
-You also have to register the multiblock itself in [runConfig](https://github.com/iristhepianist/GTQRepo/blob/main/runConfig.json)
+You also have to register the file itself in [runConfig](https://github.com/iristhepianist/GTQRepo/blob/main/runConfig.json) otherwise grs will not read it.
 Once you are done with this, you can move onto registering it.
 ```groovy
 import gregtech.common.metatileentities.MetaTileEntities
