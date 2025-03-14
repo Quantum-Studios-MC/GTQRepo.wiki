@@ -4,7 +4,7 @@ First we begin with our actual multiblock code. This is located in [classes](htt
 
 Here is one example.
 
-``groovy
+``
 package classes
 
 import gregtech.api.metatileentity.MetaTileEntity
