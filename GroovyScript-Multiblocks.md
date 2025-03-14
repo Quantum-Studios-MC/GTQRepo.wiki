@@ -30,7 +30,8 @@ import net.minecraftforge.fml.relauncher.SideOnly
 
 public class MetaTileEntityGreenhouse extends RecipeMapMultiblockController {
 
-    private static final RecipeMap<SimpleRecipeBuilder> GREENHOUSE_RECIPES = new RecipeMap<>("greenhouse", 3, 4, 1, 0, new SimpleRecipeBuilder(), false)
+    private static final RecipeMap<SimpleRecipeBuilder> GREENHOUSE_RECIPES
+= new RecipeMap<>("greenhouse", 3, 4, 1, 0, new SimpleRecipeBuilder(), false)
 
 
     public MetaTileEntityGreenhouse(ResourceLocation metaTileEntityId) {
@@ -72,7 +73,8 @@ First we begin with the actual MetaTileEntity. We make the class using “public
 Next, we make its recipe-map.
 
 ```groovy
-private static final RecipeMap<SimpleRecipeBuilder> GREENHOUSE_RECIPES = new RecipeMap<>("greenhouse", 3, 4, 1, 0, new SimpleRecipeBuilder(), false)
+private static final RecipeMap<SimpleRecipeBuilder> 
+GREENHOUSE_RECIPES = new RecipeMap<>("greenhouse", 3, 4, 1, 0, new SimpleRecipeBuilder(), false)
 ```
 
 This is the place where this happens. The numbers are item inputs, item outputs, fluid inputs, fluid outputs. 
