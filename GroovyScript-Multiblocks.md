@@ -77,8 +77,8 @@ This is the place where this happens. The numbers are item inputs, item outputs,
 The recipemap’s name is given above; GREENHOUSE_RECIPES. Then the “greenhouse” is what will be used in Groovy for the actual recipes.
 
 Then we have the actual multiblock’s definitions. This is in this.
-
-`  @Override
+```groovy
+ @Override
     protected BlockPattern createStructurePattern() {
         return FactoryBlockPattern.start()
                 .aisle(" CCC ", " CCC ", " CCC ", " CCC ")
@@ -94,22 +94,23 @@ Then we have the actual multiblock’s definitions. This is in this.
                         .or(autoAbilities()))
                 .where('#' as char, air())
                 .build()
-`
+```
 There is actually no reason to do this weird MetaBlocks stuff. You can also do blockstate. 
-
+```groovy
                 .where('D' as char, states(blockstate("minecraft:cobblestone")))
+```
 Simple as that.
 
 
 Once you are done with this, you can move onto registering it.
-
+```groovy
 import gregtech.common.metatileentities.MetaTileEntities
 import classes.MetaTileEntity(Name)
 
 if (!isReloading()) {
 MetaTileEntities.registerMetaTileEntity(32001, new MetaTileEntity(Name)(new ResourceLocation("gtaurora", "(name)")))
 }
-
+```
 This is in postInit, in [here](https://github.com/iristhepianist/GTQRepo/blob/main/postInit/multiblocks.groovy).
 
 Anyway, once you’re done with that, we move onto the last step, that is lang. The simplest way to do this is in [here](https://github.com/iristhepianist/GTQRepo/blob/main/assets/gtaurora/lang/en_us.lang), write 
