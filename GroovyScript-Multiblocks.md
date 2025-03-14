@@ -4,6 +4,7 @@ First we begin with our actual multiblock code. This is located in [classes](htt
 
 Here is one example.
 
+```groovy
 package classes
 
 import gregtech.api.metatileentity.MetaTileEntity
@@ -64,7 +65,7 @@ public class MetaTileEntityGreenhouse extends RecipeMapMultiblockController {
     public ICubeRenderer getBaseTexture(IMultiblockPart sourcePart) {
         return Textures.VOLTAGE_CASINGS[0]
     }
-}
+}```
 
 First we begin with the actual MetaTileEntity. We make the class using “public class” as you can see;
 Next, we make its recipe-map.
