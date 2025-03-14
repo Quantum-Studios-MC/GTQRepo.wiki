@@ -71,7 +71,9 @@ public class MetaTileEntityGreenhouse extends RecipeMapMultiblockController {
 First we begin with the actual MetaTileEntity. We make the class using “public class” as you can see;
 Next, we make its recipe-map.
 
-`private static final RecipeMap<SimpleRecipeBuilder> GREENHOUSE_RECIPES = new RecipeMap<>("greenhouse", 3, 4, 1, 0, new SimpleRecipeBuilder(), false)`
+```groovy
+private static final RecipeMap<SimpleRecipeBuilder> GREENHOUSE_RECIPES = new RecipeMap<>("greenhouse", 3, 4, 1, 0, new SimpleRecipeBuilder(), false)
+```
 
 This is the place where this happens. The numbers are item inputs, item outputs, fluid inputs, fluid outputs. 
 The recipemap’s name is given above; GREENHOUSE_RECIPES. Then the “greenhouse” is what will be used in Groovy for the actual recipes.
