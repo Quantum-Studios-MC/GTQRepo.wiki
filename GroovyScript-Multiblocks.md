@@ -4,7 +4,7 @@ First we begin with our actual multiblock code. This is located in [classes](htt
 
 Here is one example.
 
-``package classes
+`package classes
 
 import gregtech.api.metatileentity.MetaTileEntity
 import gregtech.api.metatileentity.interfaces.IGregTechTileEntity
@@ -64,19 +64,19 @@ public class MetaTileEntityGreenhouse extends RecipeMapMultiblockController {
     public ICubeRenderer getBaseTexture(IMultiblockPart sourcePart) {
         return Textures.VOLTAGE_CASINGS[0]
     }
-}``
+}`
 
 First we begin with the actual MetaTileEntity. We make the class using “public class” as you can see;
 Next, we make its recipe-map.
 
-private static final RecipeMap<SimpleRecipeBuilder> GREENHOUSE_RECIPES = new RecipeMap<>("greenhouse", 3, 4, 1, 0, new SimpleRecipeBuilder(), false)
+`private static final RecipeMap<SimpleRecipeBuilder> GREENHOUSE_RECIPES = new RecipeMap<>("greenhouse", 3, 4, 1, 0, new SimpleRecipeBuilder(), false)`
 
 This is the place where this happens. The numbers are item inputs, item outputs, fluid inputs, fluid outputs. 
 The recipemap’s name is given above; GREENHOUSE_RECIPES. Then the “greenhouse” is what will be used in Groovy for the actual recipes.
 
 Then we have the actual multiblock’s definitions. This is in this.
 
-  @Override
+`  @Override
     protected BlockPattern createStructurePattern() {
         return FactoryBlockPattern.start()
                 .aisle(" CCC ", " CCC ", " CCC ", " CCC ")
@@ -92,7 +92,7 @@ Then we have the actual multiblock’s definitions. This is in this.
                         .or(autoAbilities()))
                 .where('#' as char, air())
                 .build()
-
+`
 There is actually no reason to do this weird MetaBlocks stuff. You can also do blockstate. 
 
                 .where('D' as char, states(blockstate("minecraft:cobblestone")))
