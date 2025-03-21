@@ -115,7 +115,7 @@ This is in postInit, in [here](https://github.com/iristhepianist/GTQRepo/blob/ma
 
 Anyway, once you’re done with that, we move onto the last step, that is lang. The simplest way to do this is in [here](https://github.com/iristhepianist/GTQRepo/blob/main/assets/gtaurora/lang/en_us.lang), write 
 
-<your-modid>.machine.<your-name>.name=<Your Name>
+your-modid.machine.your-name.name=Your Name
 
 Our modid is gtaurora. This will add a lang entry which allows you to write the in-game name of the block.
 
