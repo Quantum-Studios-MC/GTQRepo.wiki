@@ -1,6 +1,6 @@
 The CRMC wiki is slightly outtdated for this one. So, i will be explaining it here.
 
-First we begin with our actual multiblock code. This is located in [classes](https://github.com/iristhepianist/GTQRepo/tree/main/classes). The file must be named MetaTileEntity<Your-Name>.
+First we begin with our actual multiblock code. This is located in [classes](https://github.com/iristhepianist/GTQRepo/tree/main/classes). The file must be named MetaTileEntityYour-Name. 
 
 Here is one example.
 
@@ -108,7 +108,7 @@ import gregtech.common.metatileentities.MetaTileEntities
 import classes.MetaTileEntity(Name)
 
 if (!isReloading()) {
-MetaTileEntities.registerMetaTileEntity(32001, new MetaTileEntity(Name)(new ResourceLocation("gtaurora", "(name)")))
+MetaTileEntities.registerMetaTileEntity(32001, new MetaTileEntity(Name)(new ResourceLocation("gtaurora", "your-name")))
 }
 ```
 This is in postInit, in [here](https://github.com/iristhepianist/GTQRepo/blob/main/postInit/multiblocks.groovy).
